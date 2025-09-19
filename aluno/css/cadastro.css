@@ -1,0 +1,26 @@
+label{
+    display:block;
+}
+
+
+body{
+    background-color: aquamarine;
+    align-items: center;
+}
+
+username{
+    align-items: center;
+}
+
+div{
+    background-color: blue;
+    
+}
+
+button{
+    margin: 20px;
+}
+
+.form-container{
+    margin-left: 20px;
+}
